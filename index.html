@@ -1,81 +1,155 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-<meta charset="UTF-8">
-<title>lunalol</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<!-- FAVICON -->
-<link rel="icon" href="https://i.pinimg.com/736x/e7/dc/d7/e7dcd73d308c06e2dedec0c4dc14ba5d.jpg">
+  <title>lunalol</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;500&family=Pacifico&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <!-- FAVICON -->
+  <link
+    rel="icon"
+    href="https://i.pinimg.com/736x/e7/dc/d7/e7dcd73d308c06e2dedec0c4dc14ba5d.jpg"
+  >
+
+  <!-- FONTES -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;500&family=Pacifico&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<div class="card">
+  <!-- CARD PRINCIPAL -->
+  <div class="card">
 
-  <img src="https://i.pinimg.com/736x/b4/5b/2b/b45b2beec1c953f9c28b7bac68077504.jpg" class="avatar">
+    <img
+      src="https://i.pinimg.com/736x/b4/5b/2b/b45b2beec1c953f9c28b7bac68077504.jpg"
+      class="avatar"
+      alt="Avatar de lunalol"
+    >
 
-  <h1>lunalol</h1>
+    <h1>lunalol</h1>
 
-  <p class="subtitle">coder • reviewer • community mod</p>
+    <p class="subtitle">coder • reviewer • community mod</p>
 
-  <div class="divider">✦</div>
+    <div class="divider">✦</div>
 
-  <div class="links">
+    <!-- LINKS -->
+    <div class="links">
 
-    <a href="#">
-      <span class="dot"></span>
-      <img src="https://t4.ftcdn.net/jpg/04/87/48/35/360_F_487483543_uUsFUlazQwXn1qCmip8Cu4P504Hj8dZk.jpg" class="icon">
-      Gestão & Análise de Dados
-    </a>
+      <a href="#">
+        <span class="dot"></span>
 
-    <a href="https://www.imdb.com/pt/" target="_blank">
-      <span class="dot"></span>
-      <img src="https://upload.wikimedia.org/wikipedia/commons/6/69/IMDB_Logo_2016.svg" class="icon">
-      Reviewer oficial by IMDb
-    </a>
+        <img
+          src="https://t4.ftcdn.net/jpg/04/87/48/35/360_F_487483543_uUsFUlazQwXn1qCmip8Cu4P504Hj8dZk.jpg"
+          class="icon"
+          alt="Ícone de dados"
+        >
 
-    <a href="https://discord.gg/leagueofhu3br" target="_blank">
-      <span class="dot"></span>
-      <img src="https://pbs.twimg.com/profile_images/1952907763366920193/RdCvd5Fn_400x400.jpg" class="icon">
-      Mod Staff 
-    </a>
+        Gestão &amp; Análise de Dados
+      </a>
+
+      <a
+        href="https://www.imdb.com/pt/"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="dot"></span>
+
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/6/69/IMDB_Logo_2016.svg"
+          class="icon"
+          alt="IMDb"
+        >
+
+        Reviewer oficial by IMDb
+      </a>
+
+      <a
+        href="https://discord.gg/leagueofhu3br"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="dot"></span>
+
+        <img
+          src="https://pbs.twimg.com/profile_images/1952907763366920193/RdCvd5Fn_400x400.jpg"
+          class="icon"
+          alt="Discord"
+        >
+
+        Mod Staff
+      </a>
+
+    </div>
+
+    <p class="quote">soft code, loud mind</p>
 
   </div>
 
-  <p class="quote">soft code, loud mind</p>
 
-</div>
+  <!-- BIO -->
+  <div class="bio-float hide" id="bioFloat">
 
-<!--BIO -->
-<div class="bio-float hide" id="bioFloat">
-  <div class="bio-card">
-    <button class="close-btn" onclick="toggleBio()">✕</button>
+    <div class="bio-card">
 
-    <p>
-𝐴 𝑚𝑖𝑛ℎ𝑎 𝑡𝑟𝑎𝑗𝑒𝑡ó𝑟𝑖𝑎 𝑛𝑎 𝑤𝑒𝑏 𝑐𝑜𝑚𝑒ç𝑜𝑢 𝑝𝑒𝑙𝑎 𝑐𝑢𝑟𝑖𝑜𝑠𝑖𝑑𝑎𝑑𝑒. 𝐴𝑞𝑢𝑒𝑙𝑎 𝑣𝑜𝑛𝑡𝑎𝑑𝑒 𝑑𝑒 𝑒𝑛𝑡𝑒𝑛𝑑𝑒𝑟 𝑡𝑢𝑑𝑜 𝑜 𝑞𝑢𝑒 𝑎𝑐𝑜𝑛𝑡𝑒𝑐𝑒 𝑝𝑜𝑟 𝑡𝑟á𝑠 𝑑𝑎𝑠 𝑡𝑒𝑙𝑎𝑠. 𝐶𝑜𝑚 𝑜 𝑡𝑒𝑚𝑝𝑜, 𝑖𝑠𝑠𝑜 𝑑𝑒𝑖𝑥𝑜𝑢 𝑑𝑒 𝑠𝑒𝑟 𝑎𝑝𝑒𝑛𝑎𝑠 𝑢𝑚 𝑖𝑛𝑡𝑒𝑟𝑒𝑠𝑠𝑒 𝑒 𝑝𝑎𝑠𝑠𝑜𝑢 𝑎 𝑓𝑎𝑧𝑒𝑟 𝑝𝑎𝑟𝑡𝑒 𝑑𝑒 𝑞𝑢𝑒𝑚 𝑒𝑢 𝑠𝑜𝑢.<br><br>
+      <button
+        class="close-btn"
+        onclick="toggleBio()"
+        aria-label="Fechar biografia"
+      >
+        ✕
+      </button>
 
-𝐻𝑜𝑗𝑒, 𝑣𝑖𝑣𝑜 𝑒𝑠𝑠𝑒 𝑢𝑛𝑖𝑣𝑒𝑟𝑠𝑜 𝑒𝑥𝑝𝑙𝑜𝑟𝑎𝑛𝑑𝑜 𝑖𝑑𝑒𝑖𝑎𝑠 𝑒 𝑡𝑟𝑎𝑛𝑠𝑓𝑜𝑟𝑚𝑎𝑛𝑑𝑜 𝑐𝑜𝑛ℎ𝑒𝑐𝑖𝑚𝑒𝑛𝑡𝑜 𝑒𝑚 𝑎𝑙𝑔𝑜 𝑚𝑎𝑖𝑠 𝑙𝑒𝑣𝑒 e visual ao usuário. 𝑃𝑟𝑜𝑓𝑖𝑠𝑠𝑖𝑜𝑛𝑎𝑙𝑚𝑒𝑛𝑡𝑒, 𝑡𝑒𝑛ℎ𝑜 𝑢𝑚𝑎 𝑏𝑎𝑠𝑒 𝑠ó𝑙𝑖𝑑𝑎 𝑒𝑚 𝑐𝑜𝑚𝑢𝑛𝑖𝑐𝑎çã𝑜 e interação interpessoal, 𝑜 𝑞𝑢𝑒 𝑚𝑒 𝑝𝑒𝑟𝑚𝑖𝑡𝑒 𝑐𝑜𝑚𝑝𝑟𝑒𝑒𝑛𝑑𝑒𝑟 𝑝𝑒𝑠𝑠𝑜𝑎𝑠, 𝑐𝑜𝑛𝑡𝑒𝑥𝑡𝑜𝑠 𝑒 𝑛𝑒𝑐𝑒𝑠𝑠𝑖𝑑𝑎𝑑𝑒𝑠 𝑐𝑜𝑚 𝑚𝑎𝑖𝑠 𝑠𝑒𝑛𝑠𝑖𝑏𝑖𝑙𝑖𝑑𝑎𝑑𝑒.<br><br>
+      <p>
+        𝐴 𝑚𝑖𝑛ℎ𝑎 𝑡𝑟𝑎𝑗𝑒𝑡ó𝑟𝑖𝑎 𝑛𝑎 𝑤𝑒𝑏 𝑐𝑜𝑚𝑒ç𝑜𝑢 𝑝𝑒𝑙𝑎 𝑐𝑢𝑟𝑖𝑜𝑠𝑖𝑑𝑎𝑑𝑒. 𝐴𝑞𝑢𝑒𝑙𝑎 𝑣𝑜𝑛𝑡𝑎𝑑𝑒 𝑑𝑒 𝑒𝑛𝑡𝑒𝑛𝑑𝑒𝑟 𝑡𝑢𝑑𝑜 𝑜 𝑞𝑢𝑒 𝑎𝑐𝑜𝑛𝑡𝑒𝑐𝑒 𝑝𝑜𝑟 𝑡𝑟á𝑠 𝑑𝑎𝑠 𝑡𝑒𝑙𝑎𝑠. 𝐶𝑜𝑚 𝑜 𝑡𝑒𝑚𝑝𝑜, 𝑖𝑠𝑠𝑜 𝑑𝑒𝑖𝑥𝑜𝑢 𝑑𝑒 𝑠𝑒𝑟 𝑎𝑝𝑒𝑛𝑎𝑠 𝑢𝑚 𝑖𝑛𝑡𝑒𝑟𝑒𝑠𝑠𝑒 𝑒 𝑝𝑎𝑠𝑠𝑜𝑢 𝑎 𝑓𝑎𝑧𝑒𝑟 𝑝𝑎𝑟𝑡𝑒 𝑑𝑒 𝑞𝑢𝑒𝑚 𝑒𝑢 𝑠𝑜𝑢.
+        <br><br>
 
-    </p>
+        𝐻𝑜𝑗𝑒, 𝑣𝑖𝑣𝑜 𝑒𝑠𝑠𝑒 𝑢𝑛𝑖𝑣𝑒𝑟𝑠𝑜 𝑒𝑥𝑝𝑙𝑜𝑟𝑎𝑛𝑑𝑜 𝑖𝑑𝑒𝑖𝑎𝑠 𝑒 𝑡𝑟𝑎𝑛𝑠𝑓𝑜𝑟𝑚𝑎𝑛𝑑𝑜 𝑐𝑜𝑛ℎ𝑒𝑐𝑖𝑚𝑒𝑛𝑡𝑜 𝑒𝑚 𝑎𝑙𝑔𝑜 𝑚𝑎𝑖𝑠 𝑙𝑒𝑣𝑒 𝑒 𝑣𝑖𝑠𝑢𝑎𝑙 𝑎𝑜 𝑢𝑠𝑢á𝑟𝑖𝑜. 𝑃𝑟𝑜𝑓𝑖𝑠𝑠𝑖𝑜𝑛𝑎𝑙𝑚𝑒𝑛𝑡𝑒, 𝑡𝑒𝑛ℎ𝑜 𝑢𝑚𝑎 𝑏𝑎𝑠𝑒 𝑠ó𝑙𝑖𝑑𝑎 𝑒𝑚 𝑐𝑜𝑚𝑢𝑛𝑖𝑐𝑎çã𝑜 𝑒 𝑖𝑛𝑡𝑒𝑟𝑎çã𝑜 𝑖𝑛𝑡𝑒𝑟𝑝𝑒𝑠𝑠𝑜𝑎𝑙, 𝑜 𝑞𝑢𝑒 𝑚𝑒 𝑝𝑒𝑟𝑚𝑖𝑡𝑒 𝑐𝑜𝑚𝑝𝑟𝑒𝑒𝑛𝑑𝑒𝑟 𝑝𝑒𝑠𝑠𝑜𝑎𝑠, 𝑐𝑜𝑛𝑡𝑒𝑥𝑡𝑜𝑠 𝑒 𝑛𝑒𝑐𝑒𝑠𝑠𝑖𝑑𝑎𝑑𝑒𝑠 𝑐𝑜𝑚 𝑚𝑎𝑖𝑠 𝑠𝑒𝑛𝑠𝑖𝑏𝑖𝑙𝑖𝑑𝑎𝑑𝑒.
+        <br><br>
+      </p>
+
+    </div>
 
   </div>
-</div>
 
-<!--PLAYER -->
-<div class="music-player">
-  <button id="playBtn">♡</button>
-  <input type="range" id="volumeControl" min="0" max="1" step="0.01" value="0.5">
-  <span class="song-label">mood ♡</span>
-</div>
 
-<audio id="bgMusic" loop>
-  <source src="musica.mp3" type="audio/mpeg">
-</audio>
+  <!-- PLAYER -->
+  <div class="music-player">
 
-<script src="script.js"></script>
+    <button id="playBtn" aria-label="Reproduzir música">
+      ♡
+    </button>
+
+    <input
+      type="range"
+      id="volumeControl"
+      min="0"
+      max="1"
+      step="0.01"
+      value="0.5"
+      aria-label="Controle de volume"
+    >
+
+    <span class="song-label">mood ♡</span>
+
+  </div>
+
+
+  <!-- ÁUDIO -->
+  <audio id="bgMusic" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+  </audio>
+
+
+  <!-- JAVASCRIPT -->
+  <script src="script.js"></script>
 
 </body>
 </html>
